@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Mr Zisidis • Computer Science Hub",
+    "url": "https://mrzisidis.github.io/",
+    "category": "CS Hub",
+    "description": "Main Computer Science Hub with resources for IB Computer Science, Pearson Edexcel iGCSE Computer Science, and GCSE Computer Science.",
+    "headings": [
+      "Welcome to Computer Science",
+      "IB Computer Science",
+      "iGCSE Computer Science",
+      "GCSE Computer Science"
+    ],
+    "keywords": "computer science hub ib igcse gcse revision playgrounds sorting pseudocode ia"
+  },
+  {
+    "title": "IB Computer Science Mini Websites",
+    "url": "https://mrzisidis.github.io/ib-cs-mini-websites/",
+    "category": "IB CS",
+    "description": "Resources and interactive materials for IB Computer Science: topic overviews, practice tasks, and Internal Assessment (IA) support materials.",
+    "headings": [
+      "IB Computer Science",
+      "Topic Overviews",
+      "IA Support Materials"
+    ],
+    "keywords": "ib computer science diploma programme sl hl internal assessment ia topics trees algorithms"
+  },
+  {
+    "title": "IB CS HL - Trees Lesson 1",
+    "url": "https://mrzisidis.github.io/ib-cs/IB_CS_HL_Trees_Lesson_1.html",
+    "category": "IB CS",
+    "description": "Interactive IB CS Higher Level lesson on Trees: recursive thinking, root, parent, child, leaf, subtree, and Binary Search Trees (BSTs).",
+    "headings": [
+      "Trees",
+      "Lesson Objectives",
+      "Activity 1: The Human Tree",
+      "Key Terms",
+      "Recursive Thinking",
+      "Interactive Definitions",
+      "Activity 3: Cup-Stacking BSTs",
+      "Exit Ticket: Label the Tree"
+    ],
+    "keywords": "ib cs hl trees binary search tree bst root parent child leaf subtree recursive thinking data structures"
+  },
+  {
+    "title": "iGCSE CS Mini Websites • Pearson Edexcel",
+    "url": "https://mrzisidis.github.io/igcse-cs-mini-websites/",
+    "category": "iGCSE CS",
+    "description": "Tailored resources and revision materials for the Pearson Edexcel International GCSE (iGCSE 4CP0) Computer Science specification.",
+    "headings": [
+      "The International GCSE Launchpad",
+      "Understanding Pearson Edexcel iGCSE CS (4CP0)",
+      "Paper 1: Principles of Computer Science",
+      "Paper 2: Application of Computational Thinking",
+      "iGCSE Revision Hub",
+      "Shared GCSE CS Resources"
+    ],
+    "keywords": "igcse edexcel 4cp0 paper 1 paper 2 binary hexadecimal unicode cpu von neumann tcp ip pseudocode python"
+  },
+  {
+    "title": "Pearson Edexcel iGCSE CS Revision Portal",
+    "url": "https://mrzisidis.github.io/igcse-cs-mini-websites/IGCSE_CS_Revision_Portal.html",
+    "category": "iGCSE CS",
+    "description": "Interactive Revision Portal & Study Center with lessons on Computer Systems, Data Representation, Algorithms, Edexcel Past Papers, Mark Schemes, and Syllabus Tracker.",
+    "headings": [
+      "Interactive Revision Portal & Study Center",
+      "Lesson 1: Computer Systems & Architecture",
+      "Lesson 2: Data Representation & Modeling",
+      "Lesson 3: Algorithms, Logic & Code Debugging",
+      "Teacher & Student Exam Resources",
+      "Edexcel Past Paper",
+      "Edexcel Mark Scheme",
+      "Interactive Syllabus Tracker",
+      "Personal Edexcel Revision Checklist"
+    ],
+    "keywords": "igcse revision portal edexcel computer systems architecture data representation algorithms debugging past paper mark scheme syllabus tracker checklist"
+  },
+  {
+    "title": "GCSE Computer Science Mini Websites",
+    "url": "https://mrzisidis.github.io/gcse-cs-mini-websites/",
+    "category": "GCSE CS",
+    "description": "Interactive mini-websites for GCSE Computer Science revision and classroom use: lists & sorting visualisations, theory review, and Python playgrounds.",
+    "headings": [
+      "GCSE Computer Science Mini Websites"
+    ],
+    "keywords": "gcse computer science revision python lists sorting merge sort bubble sort year 10 review"
+  },
+  {
+    "title": "Standard Algorithms Revision",
+    "url": "https://mrzisidis.github.io/gcse-cs-mini-websites/algorithm-revision.html",
+    "category": "GCSE CS",
+    "description": "Master Searching (Linear, Binary) and Sorting (Bubble, Merge). Includes midpoint logic drills, logic reorder, and exam-style tracing.",
+    "headings": [
+      "Standard Algorithms",
+      "Searching & Sorting"
+    ],
+    "keywords": "standard algorithms linear search binary search bubble sort merge sort midpoint drill tracing"
+  },
+  {
+    "title": "Networks & Protocols Revision",
+    "url": "https://mrzisidis.github.io/gcse-cs-mini-websites/networks-protocols-revision.html",
+    "category": "GCSE CS",
+    "description": "Standardized communication, the TCP/IP 4-layer model, protocol mapping exercises, and network security foundations.",
+    "headings": [
+      "Networks & Protocols",
+      "TCP/IP 4-Layer Model"
+    ],
+    "keywords": "networks protocols tcp ip 4 layer model http https ftp smtp dns network security"
+  },
+  {
+    "title": "Cybersecurity Revision",
+    "url": "https://mrzisidis.github.io/gcse-cs-mini-websites/cybersecurity-revision.html",
+    "category": "GCSE CS",
+    "description": "Explore cyber attacks, human vulnerabilities, threat identification exercises, and defense mechanisms.",
+    "headings": [
+      "Cybersecurity",
+      "Threats & Defenses"
+    ],
+    "keywords": "cybersecurity phishing social engineering malware brute force sql injection defense secure code"
+  },
+  {
+    "title": "Python Playground",
+    "url": "https://mrzisidis.github.io/gcse-cs-mini-websites/python_playground.html",
+    "category": "GCSE CS",
+    "description": "Interactive Python environment directly in your browser using Pyodide. Write code, run algorithm templates, and benchmark execution speed.",
+    "headings": [
+      "Python Playground"
+    ],
+    "keywords": "python playground pyodide compiler ide browser coding templates benchmarking"
+  },
+  {
+    "title": "Lists & Sorting Revision",
+    "url": "https://mrzisidis.github.io/gcse-cs-mini-websites/python-rev-lists-sorting.html",
+    "category": "GCSE CS",
+    "description": "Hands-on Python list playground, step-by-step Merge Sort visualisation, and side-by-side comparison with optimised Bubble Sort.",
+    "headings": [
+      "Lists & Sorting Revision",
+      "Merge Sort",
+      "Bubble Sort"
+    ],
+    "keywords": "python lists arrays indexing slicing merge sort bubble sort comparison visualisation"
+  },
+  {
+    "title": "Log Analyser",
+    "url": "https://mrzisidis.github.io/gcse-cs-mini-websites/log_analyser.html",
+    "category": "GCSE CS",
+    "description": "Practice file handling, string splitting, validation, extracting timestamps, and sorting datasets on real text log structures.",
+    "headings": [
+      "Log Analyser"
+    ],
+    "keywords": "log analyser file handling string splitting validation timestamps sorting paper 2"
+  }
+]

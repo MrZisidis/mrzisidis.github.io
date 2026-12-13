@@ -62,7 +62,14 @@
                 <span class="text-slate-800 font-semibold">Revision Portal</span>
             </div>
             <!-- Header Right Menu -->
-            <nav class="flex items-center gap-6">
+            <nav class="flex items-center gap-4">
+                <button type="button" data-cs-search-trigger
+                    class="inline-flex items-center gap-2 px-3 py-1 rounded-lg border border-slate-200 bg-white hover:bg-slate-100 text-slate-600 hover:text-indigo-600 text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
+                    aria-label="Search Computer Science Hub">
+                    <i class="fas fa-search text-slate-400" aria-hidden="true"></i>
+                    <span>Search</span>
+                    <kbd class="hidden sm:inline-block text-xs px-1.5 py-0.5 rounded bg-slate-50 border border-slate-200 text-slate-400 font-sans">Ctrl+K</kbd>
+                </button>
                 <a href="https://mrzisidis.github.io/" class="text-slate-600 hover:text-indigo-600 font-semibold text-sm">CS Hub</a>
             </nav>
         </div>
@@ -1540,5 +1547,6 @@
         // Set copyright year
         document.getElementById('year').textContent = new Date().getFullYear();
     </script>
+    <script src="../assets/search.js" defer></script>
 </body>
 </html>
